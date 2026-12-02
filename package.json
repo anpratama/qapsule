@@ -8,12 +8,14 @@
     "deploy": "tsx --env-file=.env scripts/deploy.ts",
     "deploy:qapsule": "tsx --env-file=.env scripts/deploy-qapsule.ts",
     "e2e": "tsx --env-file=.env scripts/e2e-onchain.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "sdk:status": "tsx --env-file=.env scripts/sdk-status.ts"
   },
   "dependencies": {
     "@noble/hashes": "^2.4.0",
     "@noble/post-quantum": "^0.7.1",
     "@qorechain/evm": "^0.14.0",
+    "@qorechain/sdk": "^0.14.0",
     "viem": "^2.0.0"
   },
   "devDependencies": {

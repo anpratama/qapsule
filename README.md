@@ -59,6 +59,7 @@ window helper ships with the official Hardhat starter template (`window register
 - `contracts/Qapsule.sol` — the time-gate contract
 - `contracts/Qapsule.artifact.ts` — compiled artifact (solc 0.8.28)
 - `scripts/deploy-qapsule.ts` — deploy via `@qorechain/evm`
+- `scripts/sdk-status.ts` — read-only `@qorechain/sdk` account, PQC key, and window check
 - `scripts/e2e-onchain.ts` — full lifecycle proof against the live testnet contract
 - `web/` — the browser app (all crypto runs client-side)
 - `qapsule-deployment.json` — deployment record
@@ -68,6 +69,7 @@ window helper ships with the official Hardhat starter template (`window register
 ```bash
 npm install
 # .env: QORE_EVM_RPC_URL=https://evm-testnet.qore.host and QORE_EVM_PRIVATE_KEY=<funded testnet deployer>
+QORE_COSMOS_ADDRESS=<deployer qor1 address> npm run sdk:status  # read-only SDK check
 npm run deploy:qapsule   # deploy (window must be open)
 npm run e2e              # seal -> early reveal blocked -> reveal -> open, on testnet
 # web app: serve web/ statically, e.g. npx serve web
